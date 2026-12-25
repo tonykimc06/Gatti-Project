@@ -12,6 +12,13 @@
 
 커뮤니티에서 함께 운동할 사람을 찾고 활동을 이어 가는 사용 사례를 검토했다.
 
+## 프로젝트 파일
+
+- [Gatti 프로젝트 흐름 보고서](https://app.notion.com/p/gatti-3801fd74b51f80f1a6b8d07ffe55a23e)
+
+- [활동 자료](materials/)　[Downloads](materials/Downloads) · [photos](materials/photos) · [대외활동](materials/%EB%8C%80%EC%99%B8%ED%99%9C%EB%8F%99) · [창업](materials/%EC%B0%BD%EC%97%85)
+- [소스 코드](source/)　[bolsaram](source/bolsaram) · [gati](source/gati) · [gatti](source/gatti) · [gatti-documents](source/gatti-documents) · [gatti_2](source/gatti_2)
+
 ---
 
 [김지후 · 전체 프로젝트](https://github.com/tonykimc06)

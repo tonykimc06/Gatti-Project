@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "볼사람",
+    "slug": "bolsaram",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "bolsaram",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Gatti 2",
+    "slug": "gatti-2",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "gatti2",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
